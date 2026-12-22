@@ -202,3 +202,59 @@ h2 {
 .media-img:hover {
     transform: scale(1.05);
 }
+@media (max-width:767px) {
+     .site-header {
+        padding: 0.5rem 0;
+        min-height: auto;
+        height: auto;
+    }
+    .site-nav{
+        gap: 0;
+    }
+      .site-nav a {
+        padding: 0.4rem 1rem;
+    }
+     .site-logo img {
+        width: 100px;
+        height: auto;
+    }
+     .hero-title {
+        top: 50%;
+        left: 1rem;
+        right: 1rem;
+        max-width: none;
+        font-size: 1.2rem;
+        text-align: center;
+        line-height: 1.4;
+    }
+
+    .hero-img {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+      .media,
+    .media-reverse {
+        flex-direction: column;
+    }
+
+    .media-img {
+        min-width: 0;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .media-object {
+        margin-right: 0;
+        margin-bottom: 1rem;
+    }
+    .container {
+        padding: 0 1rem;
+    }
+     h2 {
+        font-size: 1.8rem;
+    }
+     table {
+        font-size: 0.8rem;
+    }
+}
